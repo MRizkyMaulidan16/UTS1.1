@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Portfolio - WebProject</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      rel="stylesheet"
+    />
+    <link href="assets/css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Tombol Menu -->
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fa fa-bars"></i>
+    </div>
+
+    <div class="main-container">
+      <!-- Sidebar -->
+      <nav class="sidebar" id="sidebar">
+        <h2 class="logo-text">WebProject</h2>
+        <ul>
+          <li>
+            <a href="index.html"><i class="fa fa-home"></i> Home</a>
+          </li>
+          <li>
+            <a href="about.html"><i class="fa fa-book"></i> About</a>
+          </li>
+          <li>
+            <a href="portfolio.html" class="active"
+              ><i class="fa fa-picture-o"></i> Portfolio</a
+            >
+          </li>
+          <li>
+            <a href="contact.html"><i class="fa fa-phone"></i> Contact</a>
+          </li>
+        </ul>
+        <div class="theme-wrapper">
+          <span class="theme-label">Theme</span>
+          <div class="theme-buttons">
+            <button class="theme purple" data-theme="default"></button>
+            <button class="theme blue" data-theme="blue"></button>
+            <button class="theme green" data-theme="green"></button>
+            <button class="theme dark" data-theme="dark"></button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Konten Utama -->
+      <div class="content">
+        <div class="portfolio-container">
+          <h1>My Portfolio</h1>
+          <p>Berikut beberapa proyek atau hasil desain yang telah saya buat.</p>
+
+          <div class="portfolio-grid">
+            <div class="portfolio-grid">
+              <div class="portfolio-item">
+                <img src="assets/img/3D.png" alt="Project 1" />
+                <p class="portfolio-title">Desain 3D Webpage</p>
+              </div>
+
+              <div class="portfolio-item">
+                <img src="assets/img/Form.png" alt="Project 2" />
+                <p class="portfolio-title">Form Input UI</p>
+              </div>
+
+              <div class="portfolio-item">
+                <img src="assets/img/Calculator.png" alt="Project 3" />
+                <p class="portfolio-title">Kalkulator App</p>
+              </div>
+
+              <div class="portfolio-item">
+                <img src="assets/img/Layout.png" alt="Project 4" />
+                <p class="portfolio-title">Responsive Layout</p>
+              </div>
+
+              <div class="portfolio-item">
+                <img src="assets/img/NavBar.png" alt="Project 5" />
+                <p class="portfolio-title">Navigation Bar</p>
+              </div>
+
+              <div class="portfolio-item">
+                <img src="assets/img/WebMo.png" alt="Project 6" />
+                <p class="portfolio-title">Website Modern</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="social-icons">
+        <div class="icon-item">
+          <a href="#"><i class="fa fa-whatsapp"></i></a>
+          <span>WhatsApp</span>
+        </div>
+        <div class="icon-item">
+          <a href="#"><i class="fa fa-instagram"></i></a>
+          <span>Instagram</span>
+        </div>
+        <div class="icon-item">
+          <a href="#"><i class="fa fa-facebook"></i></a>
+          <span>Facebook</span>
+        </div>
+        <div class="icon-item">
+          <a href="#"><i class="fa fa-twitter"></i></a>
+          <span>Twitter</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Script Sidebar -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

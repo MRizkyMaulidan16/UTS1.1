@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact - WebProject</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      rel="stylesheet"
+    />
+    <link href="assets/css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Tombol Menu -->
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fa fa-bars"></i>
+    </div>
+
+    <div class="main-container">
+      <!-- Sidebar -->
+      <nav class="sidebar" id="sidebar">
+        <h2 class="logo-text">WebProject</h2>
+        <ul>
+          <li>
+            <a href="index.html"><i class="fa fa-home"></i> Home</a>
+          </li>
+          <li>
+            <a href="about.html"><i class="fa fa-book"></i> About</a>
+          </li>
+          <li>
+            <a href="portfolio.html"
+              ><i class="fa fa-picture-o"></i> Portfolio</a
+            >
+          </li>
+          <li>
+            <a href="contact.html" class="active"
+              ><i class="fa fa-phone"></i> Contact</a
+            >
+          </li>
+        </ul>
+        <div class="theme-wrapper">
+          <span class="theme-label">Theme</span>
+          <div class="theme-buttons">
+            <button class="theme purple" data-theme="default"></button>
+            <button class="theme blue" data-theme="blue"></button>
+            <button class="theme green" data-theme="green"></button>
+            <button class="theme dark" data-theme="dark"></button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Konten Utama -->
+      <div class="content">
+        <div class="contact-container">
+          <h1>Contact Me</h1>
+          <p>
+            Jika kamu memiliki pertanyaan, saran, atau ingin berkolaborasi,
+            silakan isi formulir di bawah ini atau hubungi saya melalui media
+            sosial yang tersedia.
+          </p>
+
+          <!-- Formulir Kontak -->
+          <form
+            action="mailto:youremail@example.com"
+            method="POST"
+            enctype="text/plain"
+            class="contact-form"
+          >
+            <div class="form-group">
+              <label for="name">Nama</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Masukkan nama kamu"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Masukkan email kamu"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tulis pesan kamu..."
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit">Kirim Pesan</button>
+          </form>
+
+          <!-- Ikon Sosial Media -->
+          <div class="contact-social">
+            <a href="#" title="WhatsApp"><i class="fa fa-whatsapp"></i></a>
+            <a href="#" title="Instagram"><i class="fa fa-instagram"></i></a>
+            <a href="#" title="Facebook"><i class="fa fa-facebook"></i></a>
+            <a href="#" title="Twitter"><i class="fa fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        © 2025 | Created by Muhammad Rizky Maulidan Pratama - Universitas
+        Gajayana Malang
+      </p>
+    </footer>
+
+    <!-- Script Sidebar -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

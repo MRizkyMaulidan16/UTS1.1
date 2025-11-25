@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>About - Perkenalan Webpage</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      rel="stylesheet"
+    />
+    <link href="assets/css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Tombol Menu untuk layar kecil -->
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fa fa-bars"></i>
+    </div>
+
+    <div class="main-container">
+      <!-- Sidebar -->
+      <nav class="sidebar" id="sidebar">
+        <h2 class="logo-text">WebProject</h2>
+        <ul>
+          <li>
+            <a href="index.html"><i class="fa fa-home"></i> Home</a>
+          </li>
+          <li>
+            <a href="about.html" class="active"
+              ><i class="fa fa-book"></i> About</a
+            >
+          </li>
+          <li>
+            <a href="portfolio.html"
+              ><i class="fa fa-picture-o"></i> Portfolio</a
+            >
+          </li>
+          <li>
+            <a href="contact.html"><i class="fa fa-phone"></i> Contact</a>
+          </li>
+        </ul>
+        <div class="theme-wrapper">
+          <span class="theme-label">Theme</span>
+          <div class="theme-buttons">
+            <button class="theme purple" data-theme="default"></button>
+            <button class="theme blue" data-theme="blue"></button>
+            <button class="theme green" data-theme="green"></button>
+            <button class="theme dark" data-theme="dark"></button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Main Content -->
+      <div class="content">
+        <div class="about-container">
+          <div class="about-text">
+            <h1>About Me</h1>
+            <p>
+              Halo! Saya <strong>Muhammad Rizky Maulidan Pratama</strong>,
+              mahasiswa baru Universitas Gajayana Malang jurusan Sistem
+              Informasi. Halaman ini merupakan bagian dari tugas mata kuliah
+              <em>Perkenalan Perancangan Webpage</em>.
+            </p>
+            <p>
+              Saya tertarik pada bidang desain web dan pengembangan front-end.
+              Melalui tugas ini saya belajar dasar HTML dan CSS untuk membangun
+              halaman yang menarik dan responsif.
+            </p>
+            <button onclick="window.location.href='contact.html'">
+              Contact Me
+            </button>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://avatars.githubusercontent.com/u/182607974?v=4"
+              alt="Profile"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="social-icons">
+        <div class="icon-item">
+          <a href="#"><i class="fa fa-whatsapp"></i></a>
+          <span>WhatsApp</span>
+        </div>
+        <div class="icon-item">
+          <a href="#"><i class="fa fa-instagram"></i></a>
+          <span>Instagram</span>
+        </div>
+        <div class="icon-item">
+          <a href="#"><i class="fa fa-facebook"></i></a>
+          <span>Facebook</span>
+        </div>
+        <div class="icon-item">
+          <a href="#"><i class="fa fa-twitter"></i></a>
+          <span>Twitter</span>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
